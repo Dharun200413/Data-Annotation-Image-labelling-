@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['bicycle', 'motorcycle', 'pedestrian']
+
+roboflow:
+  workspace: dharunkumars-workspace
+  project: adas-road-image-annotation-haceo
+  version: 1
+  license: Private
+  url: https://app.roboflow.com/dharunkumars-workspace/adas-road-image-annotation-haceo/1
